@@ -42,5 +42,5 @@ Ceph is important because it provides a highly scalable and reliable storage sol
   infrastructure, Ceph remains performant and scalable.                                                                                                 
   As a software-defined storage system, Ceph is designed to maximise effectiveness and performance, regardless of the infrastructure it runs on.
 
-## To summarize :
+## To summarize 
 **Ceph** stands out as an adaptable and dependable storage system which allows massive data storage and management while keeping hardware overhead and failure recovery to a minimum.
