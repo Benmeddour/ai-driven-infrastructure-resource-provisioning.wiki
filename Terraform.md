@@ -129,16 +129,21 @@ For more details about the `telmate/proxmox` provider, check out the official do
 
 Also, there are other Proxmox providers you can explore, such as the [BGP/Proxmox Provider](https://github.com/bpg/terraform-provider-proxmox). I found the `telmate/proxmox` provider helpful for my first try, but feel free to experiment with others to find the one that best suits your needs.
 
-***
 ## To Summarize 
 **Terraform** is a powerful tool that transforms infrastructure management from a tedious, error-prone task into a streamlined, automated process. Its **plugin-based** architecture makes it highly flexible and extensible, enabling integration with a wide range of providers and tools. When combined with **Proxmox** and **Cloud-Init**, Terraform becomes an indispensable solution for **automated and scalable infrastructure deployment**.
 
 Whether you’re managing a single VM or an entire cluster, Terraform ensures that your infrastructure is consistent, scalable, and easy to manage. By leveraging its capabilities, you can focus on building and innovating, rather than manually configuring resources.
-
-# Rifferences
-vidioes:
+***
+# References
+**vidioes:**
 * [Automate Homelab Deployment With Terraform & Proxmox](https://www.youtube.com/watch?v=ZGWn6xREdDE)
 * [Provisioning Virtual Machines in Proxmox with Terraform – Full Walkthrough](https://www.youtube.com/watch?v=1kFBk0ePtxo&ab_channel=LearnLinuxTV)
-blogs: 
-gdsfdas
+
+**Blogs:** 
+* [How to Deploy VMs in Proxmox with Terraform](https://austinsnerdythings.com/2021/09/01/how-to-deploy-vms-in-proxmox-with-terraform/)
+* [Automate VM Provisioning Using Terraform](https://phiptech.com/automate-vm-provisioning-using-terraform/)
+* [Using Terraform with Proxmox](https://tcude.net/using-terraform-with-proxmox/)
+* [How to use Terraform and Proxmox to Deploy a VM](https://spacelift.io/blog/terraform-proxmox-provider)
+* [use Terraform to automatically provision VMs on Proxmox - here's how](https://www.xda-developers.com/use-terraform-with-proxmox/)
+* [Deploying Proxmox resources with Terraform](https://medium.com/@dcyberguy6/deploying-proxmox-resources-with-terraform-22367efcded7)
 
