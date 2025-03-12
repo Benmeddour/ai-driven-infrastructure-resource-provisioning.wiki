@@ -136,5 +136,9 @@ Also, there are other Proxmox providers you can explore, such as the [BGP/Proxmo
 Whether you’re managing a single VM or an entire cluster, Terraform ensures that your infrastructure is consistent, scalable, and easy to manage. By leveraging its capabilities, you can focus on building and innovating, rather than manually configuring resources.
 
 # Rifferences
-
+vidioes:
+* [Automate Homelab Deployment With Terraform & Proxmox](https://www.youtube.com/watch?v=ZGWn6xREdDE)
+* [Provisioning Virtual Machines in Proxmox with Terraform – Full Walkthrough](https://www.youtube.com/watch?v=1kFBk0ePtxo&ab_channel=LearnLinuxTV)
+blogs: 
+gdsfdas
 
