@@ -1,5 +1,5 @@
 # What's Terraform?
-***Terraform*** is an infrastructure as code tool that lets you define both cloud and on-prem resources in human-readable configuration files that you can version, reuse, and share. You can then use a consistent workflow to provision and manage all of your infrastructure throughout its lifecycle. Terraform can manage low-level components like compute, storage, and networking resources, as well as high-level components like DNS entries and SaaS features. For more information, visit the official [Terraform](https://developer.hashicorp.com/terraform/intro) website.
+***Terraform*** is an infrastructure as code tool that lets you define both cloud and on-prem resources in human-readable configuration files that you can version, reuse, and share. You can then use a consistent workflow to provision and manage all of your infrastructure throughout its lifecycle. Terraform can manage low-level components like compute, storage, and networking resources, as well as high-level components like DNS entries and SaaS features. For more information, visit the official **[Terraform](https://developer.hashicorp.com/terraform/intro)** website.
 
 
 # Why use Terraform? 
@@ -26,7 +26,7 @@ The true power of Terraform lies in its **plugin-based architecture**, which mak
      Plugins are versioned independently of Terraform itself. This means you can update a provider (e.g., `telmate/proxmox`) without waiting for a new Terraform release.
 
 # Terraform + Cloud-Init: A Powerful Combo
-While Terraform handles the provisioning of VMs, Cloud-Init takes care of the post-deployment customization. For example, you can use Cloud-Init to:
+While Terraform handles the provisioning of VMs, **[Cloud-Init](https://github.com/Benmeddour/PFE2025-RSD/wiki/Cloud%E2%80%90Init)** takes care of the post-deployment customization. For example, you can use Cloud-Init to:
 * Set up users and SSH keys.
 * Install software packages.
 * Configure network settings.
@@ -129,7 +129,7 @@ For more details about the `telmate/proxmox` provider, check out the official do
 
 Also, there are other Proxmox providers you can explore, such as the [BGP/Proxmox Provider](https://github.com/bpg/terraform-provider-proxmox). I found the `telmate/proxmox` provider helpful for my first try, but feel free to experiment with others to find the one that best suits your needs.
 
-## To Summarize 
+# To Summarize 
 **Terraform** is a powerful tool that transforms infrastructure management from a tedious, error-prone task into a streamlined, automated process. Its **plugin-based** architecture makes it highly flexible and extensible, enabling integration with a wide range of providers and tools. When combined with **Proxmox** and **Cloud-Init**, Terraform becomes an indispensable solution for **automated and scalable infrastructure deployment**.
 
 Whether you’re managing a single VM or an entire cluster, Terraform ensures that your infrastructure is consistent, scalable, and easy to manage. By leveraging its capabilities, you can focus on building and innovating, rather than manually configuring resources.
