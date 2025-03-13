@@ -1,4 +1,4 @@
-# What is Cloud-init
+# What is Cloud-init(Cloud instance initialization software)
 
 Managing and configuring cloud instances and servers can be a complex and time-consuming task. ***Cloud-init*** is an **open-source initialization** tool designed to simplify this process, allowing you to get your systems up and running quickly, already configured according to your needs.
 
@@ -15,8 +15,22 @@ When you deploy a new cloud instance, cloud-init takes an initial configuration 
 
 The real power of cloud-init comes from the fact that you can re-use your configuration instructions as often as you want, and always get consistent, reliable results. If you’re a system administrator and you want to deploy a whole fleet of machines, you can do so with a fraction of the time and effort it would take to manually provision them.
 
+#Example: Proxmox Template with Cloud-Init (Video Reference)
+The video ["Perfect Proxmox Template with Cloud Image and Cloud-Init"](https://youtu.be/shiIi38cJe4) demonstrates a common use case:  
+1. Download a Cloud Image: Start with a minimal OS image (e.g., Ubuntu Cloud Image).
+2. Inject Cloud-Init Config: Define user accounts, SSH keys, and packages in a user-data file.
+3. Create a Proxmox Template: Convert the configured image into a reusable VM template.
+4. Manual Steps Shown in the Video:
+
+Downloading and converting the raw image.
+
+Attaching Cloud-Init configuration via Proxmox’s UI.
+
+Installing common packages (e.g., qemu-guest-agent).
+
+Converting the VM into a template.
+
+The Problem: While Cloud-Init automates instance setup, creating the template itself still involves manual, repetitive tasks.
 # What is Packer
-
-
-*[Getting Started with cloud-init](https://youtu.be/exeuvgPxd-E)
-*[Perfect Proxmox Template with Cloud Image and Cloud Init](https://youtu.be/shiIi38cJe4)
+* [Getting Started with cloud-init](https://youtu.be/exeuvgPxd-E)
+* [cloud-init: Building clouds one Linux box at a time](https://youtu.be/1joQfUZQcPg)
