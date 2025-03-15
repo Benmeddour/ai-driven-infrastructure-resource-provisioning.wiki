@@ -64,6 +64,9 @@ While **Cloud-Init** automates instance setup, creating the template itself stil
 4. **Error Reduction**:  
    * No manual steps mean fewer mistakes in critical setups (e.g., security hardening).
 # Example of creating VM using Packer and cloud-init
+The guide [Proxmox: Create a Cloud-init Template VM with Packer](https://ronamosa.io/docs/engineer/LAB/proxmox-packer-vm/) provides an excellent example of automating Proxmox VM template creation using **Packer** and Cloud-init. It walks you through setting up Packer to build a Proxmox template from a base cloud image (e.g., Ubuntu Cloud Image), injecting **Cloud-init** configurations (like users, SSH keys, and packages), and automating post-install tasks (e.g., installing `qemu-guest-agent`). By following this guide, you can create reusable, pre-configured VM templates that streamline deployments, ensuring consistency and efficiency. It’s a must-read for anyone looking to automate Proxmox VM provisioning with modern DevOps tools.
+> **NOTE:**  
+  You may face issues with SSH connectivity when using **Cloud-init** and **Packer** to create Proxmox templates. Common problems include incorrect SSH key injection, firewall rules blocking access, or the guest agent not being properly configured. To resolve these, ensure the `user-data` file correctly specifies your SSH public key, verify that the Proxmox firewall allows SSH traffic (port 22), and confirm the QEMU guest agent is installed and running on the VM. Additionally, check the VM’s network configuration and ensure the IP address is reachable. For detailed troubleshooting, refer to the [Proxmox documentation](https://pve.proxmox.com/wiki/Main_Page) or the original guide.
 
 
 # To summarize: 
@@ -81,6 +84,5 @@ While **Cloud-Init** automates instance setup, creating the template itself stil
 **Blogs**:  
 * [Create Proxmox cloud-init templates for use with Packer](https://dev.to/mike1237/create-proxmox-cloud-init-templates-for-use-with-packer-193a)
 * [Step-by-Step Guide: Building Custom Proxmox Images with Packer](https://phiptech.com/step-by-step-guide-building-custom-proxmox-images-with-packer/#:~:text=In%20this%20guide%2C%20I%27ll%20walk%20you%20through%20a,a%20streamlined%20environment%20that%E2%80%99s%20ready%20whenever%20you%20are.)
-* [Proxmox: Create a cloud-init Template VM with Packer](https://ronamosa.io/docs/engineer/LAB/proxmox-packer-vm/)
 * [Customized Ubuntu Images using Packer + QEMU + Cloud-Init & UEFI bootloading](https://shantanoo-desai.github.io/posts/technology/packer-ubuntu-qemu/)
 * [Ubuntu Server 22.04 image with Packer and Subiquity for Proxmox](https://www.aerialls.eu/posts/ubuntu-server-2204-image-packer-subiquity-for-proxmox/)
