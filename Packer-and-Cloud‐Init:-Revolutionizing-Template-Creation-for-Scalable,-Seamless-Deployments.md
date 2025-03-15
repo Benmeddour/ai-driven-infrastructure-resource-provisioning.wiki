@@ -84,4 +84,3 @@ While **Cloud-Init** automates instance setup, creating the template itself stil
 * [Proxmox: Create a cloud-init Template VM with Packer](https://ronamosa.io/docs/engineer/LAB/proxmox-packer-vm/)
 * [Customized Ubuntu Images using Packer + QEMU + Cloud-Init & UEFI bootloading](https://shantanoo-desai.github.io/posts/technology/packer-ubuntu-qemu/)
 * [Ubuntu Server 22.04 image with Packer and Subiquity for Proxmox](https://www.aerialls.eu/posts/ubuntu-server-2204-image-packer-subiquity-for-proxmox/)
-complete the example
