@@ -137,10 +137,10 @@ Whether you’re managing a single VM or an entire cluster, Terraform ensures th
 # References
 **vidioes:**
 * [Terraform Explained](https://youtu.be/HmxkYNv1ksg)
-* [Terraform explained in 15 mins | Terraform Tutorial for Beginners](https://youtu.be/l5k1ai_GBDE) or this [What is infrastructure as code? // Terraform Tutorial](https://youtu.be/fEIIxZUf4co)
+* [What is infrastructure as code? // Terraform Tutorial](https://youtu.be/fEIIxZUf4co)
 * [Automate Homelab Deployment With Terraform & Proxmox](https://www.youtube.com/watch?v=ZGWn6xREdDE)
 * [Provisioning Virtual Machines in Proxmox with Terraform – Full Walkthrough](https://www.youtube.com/watch?v=1kFBk0ePtxo&ab_channel=LearnLinuxTV)
-
+* [8 Terraform Best Practices that will improve your TF workflow immediately](https://youtu.be/gxPykhPxRW0?list=PLDij0TS3-xawytbbfW8hZZHKfywnlS2FZ) 
 
 
 **Blogs:** 
