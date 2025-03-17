@@ -79,20 +79,6 @@ For more information, you can visit the official:
 * [k8s full course in Arabic](https://github.com/Benmeddour/PFE2025-RSD/blob/main/Kubernetes_full_course_in_arabic_by_Ahmed_Mohey.pdf)
 and for those who likes videos: 
 * [تعلم Kubernetes في 5 ساعات [دورة كاملة] - Learn Kubernetes in 5 hours [Full Course]](https://youtu.be/-LF0O8T5sOI)
-* [
-
-DZ
-
-تخطي ارتباطات التنقل
-
-
-
-
-إنشاء
-
-1
-
-الأفاتار
-Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]](https://youtu.be/X48VuDVv0do)
+* [Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]](https://youtu.be/X48VuDVv0do)
 
 
