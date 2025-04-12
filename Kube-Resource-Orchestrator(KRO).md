@@ -59,14 +59,36 @@ Why Kro Stands Out
 Kro simplifies Kubernetes for everyone—from platform teams to developers—making it a smart and modern alternative to Helm, Kustomize, and Operators.
 
 ## Example use cases
+Below, you’ll find some examples of kro being used with Google Cloud. You can find additional examples on the [kro website](https://kro.run/).
+### 🚀 Example 1: Self-Service GKE Cluster Creation
+A platform team wants to let users create **GKE clusters** without dealing with all the details.
+* They define a `GKECluster` CRD using Kro.
+* Behind the scenes, it handles things like node pools, IAM roles, and policies.
+* Users just fill in a few fields: cluster name, size, location.
 
+**Result**: Fast, self-service cluster creation—secure and consistent.
+
+![GKE Cluster Creation](https://storage.googleapis.com/gweb-cloudblog-publish/images/2_USrR93Y.max-1600x1600.jpg)
+
+### Example 2: Web App Deployment
+A DevOps engineer wants to make it easy to deploy a full web app.
+
+* They create a `WebApp` CRD with Kro.
+
+* It includes everything: deployments, services, storage, monitoring.
+
+* Developers only set what’s needed—like app name or version.
+
+**Result**: One simple spec = full app environment, ready to go.
+
+![Web App Deployment](https://storage.googleapis.com/gweb-cloudblog-publish/images/3_xKqAYzs.max-1600x1600.jpg)
 
 ## References
 ### Official
 * [kro Website](https://kro.run/)
 * [kro Documentation](https://kro.run/docs/overview)
 ### Blogs
-* [Simplify the developer experience on Kubernetes with KRO – GOOGLE](https://cloud.google.com/blog/products/containers-kubernetes/introducing-kube-resource-orchestrator)
+* [Simplify the developer experience on Kubernetes with KRO – Google](https://cloud.google.com/blog/products/containers-kubernetes/introducing-kube-resource-orchestrator)
 * [Introducing kro: Kube Resource Orchestrator – AWS](https://aws.amazon.com/blogs/opensource/introducing-open-source-kro-kube-resource-orchestrator/)
 * [Introducing Kube Resource Orchestrator (KRO)](https://platformengineering.org/blog/introducing-kubernetes-resource-orchestrator-kro)
 ### Videos
