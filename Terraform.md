@@ -26,7 +26,7 @@ The true power of Terraform lies in its **plugin-based architecture**, which mak
      Plugins are versioned independently of Terraform itself. This means you can update a provider (e.g., `telmate/proxmox`) without waiting for a new Terraform release.
 
 # Terraform + Cloud-Init: A Powerful Combo
-While Terraform handles the provisioning of VMs, **[Cloud-Init](https://github.com/Benmeddour/PFE2025-RSD/wiki/Cloud%E2%80%90Init)** takes care of the post-deployment customization. For example, you can use Cloud-Init to:
+While Terraform handles the provisioning of VMs, **Cloud-Init** takes care of the post-deployment customization. For example, you can use Cloud-Init to:
 * Set up users and SSH keys.
 * Install software packages.
 * Configure network settings.
