@@ -25,7 +25,7 @@
 
 **OPNsense** is also a free, open-source firewall and router platform, originally forked from **pfSense** in 2014 by the company **Deciso**. It runs on `HardenedBSD`, a security-enhanced fork of `FreeBSD`. **OPNsense** emphasizes **usability**, **security**, and **code quality**, offering a more **modern and intuitive web interface** compared to **pfSense**. It follows a more **structured and frequent release schedule**.
 
-![opnsense_home_dashbord_web_page](Benmeddour/PFE2025-RSD/images/opnsense/opnsense_home_dashbord_web_page.png)
+![opnsense_home_dashbord_web_page](https://github.com/Benmeddour/PFE2025-RSD/images/opnsense/opnsense_home_dashbord_web_page.png)
 
 **Key Features:**
 
