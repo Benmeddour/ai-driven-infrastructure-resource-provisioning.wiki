@@ -6,7 +6,7 @@
 
 **pfSense** is a free, open-source firewall and router distribution based on `FreeBSD`. Originally forked from the `m0n0wall` project in 2004 and maintained by **Netgate**, **pfSense** has a long history and a large, active user community. It is known for its **flexibility**, **extensive feature set**, and high degree of **customization** through a wide range of available `packages` (plugins).
 
-![pfsense_home_dashbord_web_page](/images/opnsense/pfsense_home_dashbord_web_page.webp)
+![pfsense_home_dashbord_web_page](https://github.com/Benmeddour/PFE2025-RSD/blob/main/images/opnsense/pfsense_home_dashbord_web_page.webp)
 
 **Key Features:**
 
@@ -25,7 +25,7 @@
 
 **OPNsense** is also a free, open-source firewall and router platform, originally forked from **pfSense** in 2014 by the company **Deciso**. It runs on `HardenedBSD`, a security-enhanced fork of `FreeBSD`. **OPNsense** emphasizes **usability**, **security**, and **code quality**, offering a more **modern and intuitive web interface** compared to **pfSense**. It follows a more **structured and frequent release schedule**.
 
-![opnsense_home_dashbord_web_page](https://github.com/Benmeddour/PFE2025-RSD/images/opnsense/opnsense_home_dashbord_web_page.png)
+![opnsense_home_dashbord_web_page](https://github.com/Benmeddour/PFE2025-RSD/blob/main/images/opnsense/opnsense_home_dashbord_web_page.png)
 
 **Key Features:**
 
