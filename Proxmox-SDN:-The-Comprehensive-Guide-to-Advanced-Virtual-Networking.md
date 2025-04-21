@@ -2,13 +2,13 @@
 
 Recently, especially after VMware discontinued its free ESXi hypervisor, many users and organizations have been exploring alternative virtualization platforms. Among the leading open-source options is **Proxmox VE (Virtual Environment)**, a powerful hypervisor platform for bare-metal virtualization.
 
-Widely adopted in data centers, home labs, and research labs, Proxmox is known for its ease of use, comprehensive feature set, and free licensing model. The platform is mature and actively developed, continually incorporating advanced technologies to meet modern infrastructure demands. One such advanced capability is **Software-Defined Networking (SDN)**.
+Widely adopted in data centers, home labs, and research labs, Proxmox is known for its ease of use, comprehensive feature set, **scalability**, and free licensing model. The platform is mature and actively developed, continually incorporating advanced technologies to meet modern infrastructure demands. One such advanced capability is **Software-Defined Networking (SDN)**.
 
 This document delves into Proxmox SDN, explaining what it is, its key components, primary use cases, and the benefits it provides.
 
 ## What is Proxmox SDN?
 
-Proxmox SDN is a feature that enables advanced networking capabilities within the Proxmox VE ecosystem. It allows users to define and manage virtual networks, zones, and subnets, providing flexibility and scalability for modern infrastructure needs.
+Proxmox SDN is a feature that enables advanced networking capabilities within the Proxmox VE ecosystem. It allows users to define and manage virtual networks, zones, and subnets, providing flexibility and **scalability** for modern infrastructure needs.
 
 ## Key Components
 
