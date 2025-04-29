@@ -104,12 +104,16 @@ Declarative programming describes **what** you want, leaving the system to figur
 Both paradigms are powerful and serve different needs. Mastering when to use imperative versus declarative techniques—and often blending both—empowers you to write efficient, maintainable, and scalable code. Happy coding!
 
 ## References:
+
 **Articles:**  
+
 * [Difference Between Imperative and Declarative Programming | GeeksforGeeks](https://www.geeksforgeeks.org/difference-between-imperative-and-declarative-programming/)
 * [Declarative vs imperative programming: 5 key differences](https://www.educative.io/blog/declarative-vs-imperative-programming)
 * [Imperative Vs Declarative Programming – The Key Differences Explained - ExpertBeacon](https://expertbeacon.com/imperative-vs-declarative-programming-the-key-differences-explained/)
 * [Declarative vs. Imperative Programming: 4 Key Differences](https://codefresh.io/learn/infrastructure-as-code/declarative-vs-imperative-programming-4-key-differences/)
 * [Declarative vs imperative - DEV Community](https://dev.to/ruizb/declarative-vs-imperative-4a7l)
 * [Declarative vs. Imperative Programming: A Comparative Guide | Startup House](https://startup-house.com/blog/declarative-vs-imperative-programming)  
-**Videos:**: 
+
+**Videos:** 
+
 * [Imperative vs Declarative Programming](https://youtu.be/E7Fbf7R3x6I)
