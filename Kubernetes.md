@@ -98,10 +98,9 @@ For more details, explore:
 * [k8s Cluster Architecture](https://kubernetes.io/docs/concepts/architecture/)
 
 ### Concept Explanation Videos
-
-### Courses & Tutorials:
+**Courses & Tutorials:**
 * [k8s full course in Arabic](https://github.com/Benmeddour/PFE2025-RSD/blob/main/Kubernetes_full_course_in_arabic_by_Ahmed_Mohey.pdf) (PDF guide).
-* **Video Tutorials**:
+**Video Tutorials**:
 * [تعلم Kubernetes في 5 ساعات [دورة كاملة] - Learn Kubernetes in 5 hours [Full Course]](https://youtu.be/-LF0O8T5sOI) (Arabic)
 * [Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]](https://youtu.be/X48VuDVv0do) (English)
 
