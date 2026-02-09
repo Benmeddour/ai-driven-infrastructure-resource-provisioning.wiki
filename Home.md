@@ -56,4 +56,4 @@ Securing the perimeter and managing traffic flow.
 
 # References:
 *   [Main Repository](https://github.com/Benmeddour/ai-driven-infrastructure-resource-provisioning)
-*   [Thesis Documents](./Documentation-in-IT)
+*   [Thesis Documentation](./Documentation-in-IT)
