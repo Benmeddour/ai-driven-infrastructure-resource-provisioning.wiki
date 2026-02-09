@@ -24,8 +24,6 @@ Before frameworks like ADK, AI was "trapped" in a chat box. You could ask it for
 2.  **ADK-Powered Agent**: Writes the code, checks the Proxmox cluster, realizes there is a conflict, fixes the code, and then triggers the deployment.
 **The ADK is the engine** that moves this project from "AI-assisted" to "AI-driven."
 
-![ADK Framework Logic](https://raw.githubusercontent.com/Benmeddour/ai-driven-infrastructure-resource-provisioning/main/diagrams/adk_framework_logic.png)
-
 # ADK Architecture and Main Components
 
 ### The ADK Building Blocks
