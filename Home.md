@@ -38,7 +38,7 @@ Securing the perimeter and managing traffic flow.
 *   **[Documentation in IT](./Documentation-in-IT)**: Best practices for technical documentation standards.
 *   **Monitoring**: (Coming Soon) Integration of Prometheus and Grafana.
 
-
+---
 # 🚀 Getting Started
 ### Where should I begin?
 1.  **For AI Enthusiasts**: Start with the **[AI Agent](./AI-Agent)** page to understand how Gemini 2.5 Pro manages the cluster.
