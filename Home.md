@@ -7,12 +7,12 @@ By leveraging the **Google Agent Development Kit (ADK)** and the **Gemini 2.5 Pr
 ### How is the documentation structured?
 To manage the complexity of modern datacenters, this wiki is organized according to an **8-Layer Architecture**. Each layer represents a critical component of the stack, from the AI "Brain" down to the bare-metal storage and networking.
 
----
 
-# 🏗️ The 8-Layer Knowledge Base
+# The 8-Layer Knowledge Base
 
 ## 🧠 Layer 1: AI Intelligence & Logic
 The "Brain" of the system that handles reasoning, validation, and manifest generation.
+*   **[AI Agent](./AI-Agent)**: Overview of the Multi-Agent System (MAS) and autonomous logic.
 *   **[Google Agent Development Kit (ADK)](./Google-Agent-Development-Kit-(ADK))**: The framework used to build and orchestrate our AI agents.
 *   **[Imperative vs. Declarative Programming](./Imperative-vs-Declarative-Programming)**: Understanding the shift from "How" to "What" in automation.
 
@@ -38,7 +38,6 @@ Securing the perimeter and managing traffic flow.
 *   **[Documentation in IT](./Documentation-in-IT)**: Best practices for technical documentation standards.
 *   **Monitoring**: (Coming Soon) Integration of Prometheus and Grafana.
 
----
 
 # 🚀 Getting Started
 ### Where should I begin?
