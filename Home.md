@@ -13,13 +13,12 @@ To manage the complexity of modern datacenters, this wiki is organized according
 
 ## 🧠 Layer 1: AI Intelligence & Logic
 The "Brain" of the system that handles reasoning, validation, and manifest generation.
-*   **[AI Agent](AI-Agent)**: Overview of the Multi-Agent System (MAS) and autonomous logic.
-*   **[Google Agent Development Kit (ADK)](./wiki/Google-Agent-Development-Kit-(ADK))**: The framework used to build and orchestrate our AI agents.
+*   **[Google Agent Development Kit (ADK)](./Google-Agent-Development-Kit-(ADK))**: The framework used to build and orchestrate our AI agents.
 *   **[Imperative vs. Declarative Programming](./Imperative-vs-Declarative-Programming)**: Understanding the shift from "How" to "What" in automation.
 
 ## ☁️ Layer 2 & 3: Virtualization & Storage
 The physical and virtual foundations of the cluster.
-*   **[Proxmox SDN: Advanced Virtual Networking](Proxmox-SDN:-The-Comprehensive-Guide-to-Advanced-Virtual-Networking)**: Guide to software-defined networking in Proxmox.
+*   **[Proxmox SDN: Advanced Virtual Networking](./Proxmox-SDN:-The-Comprehensive-Guide-to-Advanced-Virtual-Networking)**: Guide to software-defined networking in Proxmox.
 *   **[Ceph Distributed Storage](./Ceph)**: Deep dive into the hyper-converged, self-healing storage layer.
 *   **[Packer & Cloud-Init](./Packer-and-Cloud%E2%80%90Init:-Revolutionizing-Template-Creation-for-Scalable,-Seamless-Deployments)**: Revolutionizing VM template creation for rapid, repeatable deployments.
 
